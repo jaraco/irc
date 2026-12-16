@@ -87,5 +87,9 @@ type = [
 [tool.setuptools_scm]
 
 
+[tool.setuptools.package-data]
+irc = ["codes.txt", "rfc2812.txt"]
+
+
 [tool.pytest-enabler.mypy]
 # Disabled due to jaraco/skeleton#143
